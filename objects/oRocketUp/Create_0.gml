@@ -1,0 +1,7 @@
+x_speed = 0;
+y_speed = 0;
+
+movement_speed = 1;
+
+speed_cap = 5;
+
